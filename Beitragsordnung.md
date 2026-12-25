@@ -2,55 +2,75 @@
 
 **Fakultätsverein MPI der Uni Bayreuth ‚aluMPI‘ e. V.**
 
-Fassung vom 29.01.2017  
-Zuletzt geändert mit Beschluss der ordentlichen Mitgliederversammlung am 29.01.2017
+Fassung vom [Datum]
+
+Diese Beitragsordnung beruht auf § 6 Abs. 2 der Satzung.
 
 ---
 
-Die Beiträge der Mitglieder sowie die Zahlungsmodalitäten ergeben sich aus der Beitragsordnung des Vereins.
+
+## § 1 Mitgliedsbeitrag
+
+Der Mitgliedsbeitrag beträgt 10 € pro Geschäftsjahr.
+Für juristische Personen und Personengesellschaften beträgt er 100 € pro Geschäftsjahr.
 
 
-## § 1 Mitgliedsbeitrag Ordentlicher Mitglieder
+## § 2 Förderbeitrag
 
 **(1)**
-Der jährliche Mitgliedsbeitrag von ordentlichen Mitgliedern beträgt EUR 10,-.
+Der Förderbeitrag beträgt
+- mindestens 50 € pro Geschäftsjahr für natürliche Personen,
+- mindestens 500 € pro Geschäftsjahr für juristische Personen und Personengesellschaften
+
+und tritt an die Stelle des Mitgliedsbeitrags.
 
 **(2)**
-Der jährliche ermäßigte Mitgliedsbeitrag beträgt EUR 0,-.
+Die Fördermitgliedschaft kann zum Ende eines Geschäftsjahres durch Erklärung in Textform beendet werden; die Mitgliedschaft im Verein bleibt bestehen.
+
+
+## § 3 Fälligkeit und Befreiung
+
+**(1)**
+Die Mitgliedsbeiträge und Förderbeiträge sind jährlich am 1. März fällig.
+
+**(2)**
+Natürliche Personen, die keine Fördermitglieder sind, sind im Geschäftsjahr ihres erstmaligen Beitritts von der Beitragspflicht befreit.
+Für Fördermitglieder sowie juristische Personen und Personengesellschaften wird im Jahr ihres Beitritts der Beitrag mit der Aufnahme fällig, frühestens jedoch am 1. März.
 
 **(3)**
-Beitragsermäßigt sind Mitglieder, die am Tag der Fälligkeit des Mitgliedsbeitrags an der Universität Bayreuth eingeschrieben sind.
+Keinen Mitgliedsbeitrag zahlen:
+1. Studierende, die am Fälligkeitstag an einer Hochschule eingeschrieben und keine Fördermitglieder sind, und
+1. Ehrenmitglieder.
 
 **(4)**
-Im Geschäftsjahr des erstmaligen Beitritts gilt der ermäßigte Mitgliedsbeitrag.
-
-**(5)**
-Mitglieder, deren Beitrag nach Abs. (3) ermäßigt ist, haben die Voraussetzungen der Beitragsermäßigung nach einer Aufforderung durch den Vorstand bis zum Tag der Fälligkeit des Mitgliedsbeitrags des betreffenden Geschäftsjahrs durch Vorlage einer gültigen Immatrikulationsbescheinigung nachzuweisen.
-Die Aufforderung des Vorstandes wird an die dem Vorstand zuletzt bekannte Anschrift bzw. E-Mailadresse gerichtet.
-Erfolgt die Vorlage trotz einer Aufforderung durch den Vorstand nicht rechtzeitig, ist der Mitgliedsbeitrag nach Abs. (1) zu entrichten.
-
-**(6)**
-Der Vorstand wird ermächtigt, bis zum Ende eines jeden Geschäftsjahres zu beschließen, dass der ermäßigte Mitgliedsbeitrag im darauffolgenden Geschäftsjahr nicht erhoben wird.
+Der Vorstand kann von Studierenden einen Nachweis der Immatrikulation verlangen.
+Dieser Nachweis muss in Textform erfolgen.
+Wird er trotz Aufforderung nicht bis zum Fälligkeitstag vorgelegt, ist der Beitrag nach § 1 zu zahlen.
 
 
-## § 2 Mitgliedsbeitrag von Fördermitglieder
-
-Der Mitgliedsbeitrag von Fördermitgliedern beträgt jährlich mindestens EUR 50,-, kann jedoch nach Belieben des Fördermitglieds jederzeit erhöht werden.
-Fördermitglieder haben keinerlei Aufgaben oder Pflichten im Vereinsbetrieb, können jedoch nach Wunsch als ordentliches Vereinsmitglied anerkannt werden.
-
-
-## § 3 Mitgliedsbeitrag von Ehrenmitgliedern
-
-Ehrenmitglieder bestimmen die Höhe ihres Jahresbeitrags selbst; ein Mitgliedsbeitrag wird nicht erhoben.
-
-
-## § 4 Lastschrifteinzug, Fälligkeit, Erstattung
+## § 4 Zahlung
 
 **(1)**
-Die Mitgliedsbeiträge werden im Lastschrifteinzugsverfahren erhoben.
-Sie werden mit Beitritt des Mitglieds, ansonsten jährlich zum 01. März bzw. dem darauffolgenden Werktag des laufenden Geschäftsjahres eingezogen.
-Die Mitglieder werden rechtzeitig, mindestens aber zwei Wochen zuvor, darüber informiert.
-Bei Austritt vor dem Tag der Fälligkeit ist der Vorstand befugt, die Beiträge für das laufende Geschäftsjahr zu erlassen.
+Die Beiträge werden per SEPA-Lastschrift eingezogen.
+Beitragspflichtige Mitglieder erteilen dem Verein hierfür ein Mandat und teilen Änderungen ihrer Bankverbindung unverzüglich mit.
+Der Einzug wird mindestens 14 Tage vorher in Textform angekündigt.
 
 **(2)**
-Die Erstattung rechtmäßig erhobener Beiträge ist ausgeschlossen, wenn sich der erhobene Beitrag aufgrund einer nachträglichen Änderung der Beitragsordnung ermäßigt.
+Der Vorstand kann auf Antrag eine andere Zahlungsweise zulassen, insbesondere wenn kein Konto im SEPA-Raum besteht.
+Der Beitrag muss dann bis zum Fälligkeitstag auf dem Vereinskonto eingegangen sein.
+
+
+## § 5 Austritt und Erstattung
+
+**(1)**
+Endet die Mitgliedschaft vor dem Fälligkeitstag, wird für das laufende Geschäftsjahr kein Beitrag geschuldet.
+
+**(2)**
+Fällig gewordene Beiträge werden bei Austritt oder nachträglicher Senkung des Beitrags nicht erstattet.
+
+
+## § 6 Inkrafttreten
+
+Diese Beitragsordnung tritt mit Eintragung der am [Datum] beschlossenen Neufassung des § 6 der Satzung in das Vereinsregister in Kraft.
+Sie ersetzt die Beitragssatzung vom 29.01.2017.
+Bestehende Fördermitgliedschaften natürlicher Personen gelten fort; andere Fördermitglieder werden als reguläre Mitglieder weitergeführt.
