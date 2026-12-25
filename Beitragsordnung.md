@@ -1,4 +1,4 @@
-# Beitragssatzung
+# Beitragsordnung
 
 **Fakultätsverein MPI der Uni Bayreuth ‚aluMPI‘ e. V.**
 
