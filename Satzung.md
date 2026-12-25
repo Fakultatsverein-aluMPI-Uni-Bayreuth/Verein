@@ -14,10 +14,10 @@ Zuletzt geändert mit Beschluss der ordentlichen Mitgliederversammlung am 14.02.
 Der Verein führt den Namen „Fakultätsverein MPI der Uni Bayreuth ‚aluMPI‘ e. V.“.
 
 **(2)**
-Im Englischen trägt der Verein den Namen „Faculty Club MPI University of Bayreuth ‚aluMPI‘“.
+Der Verein kann neben dem Namen nach Abs. 1 die englische Bezeichnung „Support Association for the Faculty of Mathematics, Physics and Computer Science, University of Bayreuth ‘aluMPI’ e. V.“ führen.
 
 **(3)**
-Als Kurzname des Vereins wird ‚aluMPI‘ verwendet.
+Der Verein kann neben dem Namen nach Abs. 1 die Kurzbezeichnungen „aluMPI e. V.“ und „Fakultätsverein aluMPI e. V.“ sowie die englische Kurzbezeichnung „Faculty Support Association aluMPI e. V.“ führen.
 
 **(4)**
 Der Verein ist in das Vereinsregister beim Amtsgericht Bayreuth eingetragen (VR 200268).
